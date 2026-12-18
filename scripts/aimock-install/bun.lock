@@ -5,11 +5,11 @@
     "": {
       "name": "openbot-aimock-install",
       "dependencies": {
-        "@copilotkit/aimock": "1.57.4",
+        "@copilotkit/aimock": "1.59.1",
       },
     },
   },
   "packages": {
-    "@copilotkit/aimock": ["@copilotkit/aimock@1.57.4", "", { "peerDependencies": { "jest": ">=29", "vitest": ">=3" }, "optionalPeers": ["jest", "vitest"], "bin": { "aimock": "dist/aimock-cli.js", "llmock": "dist/cli.js" } }, "sha512-p/wBPpmF/t9eOkM5N4yLtvk3we5LT5/gfQrS3og4fvixSXZ6PcmBCFED3PAf1TL13/81AtEUt31NEK0rKIJSpQ=="],
+    "@copilotkit/aimock": ["@copilotkit/aimock@1.59.1", "", { "peerDependencies": { "jest": ">=29", "vitest": ">=3" }, "optionalPeers": ["jest", "vitest"], "bin": { "aimock": "dist/aimock-cli.js", "llmock": "dist/cli.js" } }, "sha512-Xj/T9BwBlr/z9fF35ysQgP41I7JNg3qzNySB+Hrorhje++4OAlpx3olWlwqAt65sL02CK3HZY87J+tIaF3WQ3w=="],
   }
 }
