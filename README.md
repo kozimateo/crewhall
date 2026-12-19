@@ -1,3 +1,11 @@
+![Crewhall](docs/cover.svg)
+
+<p><b>A self-hostable workspace for AI coworkers.</b><br>Choose your models, bring your agents, own your infrastructure. Web, desktop and mobile apps, approvals, routines and plugins, with any agent framework and any model.</p>
+
+> Crewhall is our build of [OpenBot](https://github.com/CopilotKit/OpenBot) by CopilotKit, under its MIT licence. Changed here (December 2026): the name and this header. Everything below is the original project's README, and product names inside the code are unchanged.
+
+---
+
 <div align="center">
 
 <h1>
